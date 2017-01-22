@@ -4,4 +4,4 @@
 /vendor
 .idea
 .DS_STORE
-.env
+config.bat
